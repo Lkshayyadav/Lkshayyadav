@@ -1,11 +1,12 @@
 <h1 align="center">Hi 👋, I'm Lakshay Yadav</h1>
 
 <h3 align="center">
-🚀 Full Stack & Mobile Developer • Backend Enthusiast • Open Source Learner
+🚀 Full Stack & Mobile Developer • Backend & Applied AI • Open Source Contributor
 </h3>
 
 <p align="center">
 Building scalable web & mobile applications with <b>TypeScript, React Native, Next.js, Node.js & PostgreSQL</b><br>
+🔧 25 merged pull requests across open source repos (Stellar/Soroban contracts, Node.js APIs, React apps)<br>
 🌱 Learning in Public • Shipping Projects • Growing Every Day
 </p>
 
@@ -23,6 +24,7 @@ Building scalable web & mobile applications with <b>TypeScript, React Native, Ne
 - 💻 Passionate Full Stack & Mobile Developer
 - 🚀 Building scalable web platforms & React Native mobile apps
 - ⚡ Engineering in-memory matching engines & real-time WebSocket pipelines
+- 🧩 Open source: 25 merged PRs, mostly in the Stellar/Soroban ecosystem (TypeScript SDKs, Soroban contract tooling, Node.js API hardening)
 - 🌱 Exploring Backend Engineering, System Design & Cloud Architecture
 - 📚 Learning Redis, Docker, Microservices & Distributed Caching
 - 🎯 Looking for Software Engineering Internships & Full-Time Opportunities
@@ -38,7 +40,7 @@ Building scalable web & mobile applications with <b>TypeScript, React Native, Ne
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://lakshayyadav.dev" target="_blank">
+<a href="https://portfolio-theta-mocha-62.vercel.app" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
@@ -89,7 +91,7 @@ Building scalable web & mobile applications with <b>TypeScript, React Native, Ne
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" height="40"/>
 <img width="10"/>
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/master/icons/prisma/prisma-original.svg" height="40"/>
 <img width="10"/>
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40"/>
@@ -118,12 +120,14 @@ Building scalable web & mobile applications with <b>TypeScript, React Native, Ne
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|----------|-------------|
-| 🚀 **CEX** | Full Stack Cryptocurrency Exchange with in-memory matching engine, WebSocket feeds & React Native mobile app |
-| 💼 **JobTrack** | SaaS Job Application Tracker with Kanban Board, Analytics & Mobile App |
-| 🧠 **Second Brain** | Knowledge Management Platform with Collections, Tagging & Search |
-| 🤖 **Elevate AI** | AI-powered Recruitment & Interview Preparation Platform |
+| Project | What it does | Links |
+|----------|--------------|-------|
+| ⚡ **CEX** | Centralized crypto exchange: in-memory price-time matching engine, Redis order queue, WebSocket order book, PostgreSQL ledger, React trading terminal + React Native app | [Code](https://github.com/Lkshayyadav/CEX) · [Live](https://cex-frontend-gamma.vercel.app) |
+| 🤖 **ElevateAI** | AI interview prep: generates role-tailored questions, skill gaps and a day-wise plan from a job description and your resume, using the Gemini API with structured output | [Code](https://github.com/Lkshayyadav/ElevateAI) · [Live](https://elevate-ai-zeta.vercel.app) |
+| 💼 **JobTrack** | Full-stack job application tracker: Kanban pipeline, follow-up reminders, analytics, CSV import/export, plus a React Native companion app | [Code](https://github.com/Lkshayyadav/JOB-TRACKER) · [Live](https://job-tracker-eight-neon.vercel.app) |
+| 🧠 **Brainly** | Second brain workspace for videos, repos, threads and PDFs with collections, tags, search and JSON backup/restore | [Code](https://github.com/Lkshayyadav/Second-brain) · [Live](https://second-brain-hazel-nu.vercel.app) |
+| 🔍 **RepoChecker** | Paste a GitHub URL and get activity metrics, contributor stats, code highlights and a side-by-side comparison of two repos | [Code](https://github.com/Lkshayyadav/GitHubWatcher) |
+| 🎨 **Portfolio** | This site: Next.js 15, TypeScript, Framer Motion, command palette, GitHub contribution calendar | [Code](https://github.com/Lkshayyadav/Portfolio) · [Live](https://portfolio-theta-mocha-62.vercel.app) |
 
 ---
 
